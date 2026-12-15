@@ -1,5 +1,7 @@
 **[Home](Home)**
 
+- [Getting started](Getting-started)
+- [Usage guide](Usage-guide)
 - [Safe web](Safe-web)
 - [Theme guide](Theme-guide)
 - [Testing](Testing)
