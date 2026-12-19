@@ -15,6 +15,7 @@ Everything Steadfast does, in the order you will meet it. New here? Start with [
 [Weather](#weather) ·
 [Looks](#looks) ·
 [Stay on track](#stay-on-track-optional-extras) ·
+[Daily limits](#daily-limits) ·
 [Backup and restore](#backup-and-restore) ·
 [Troubleshooting](#troubleshooting)
 
@@ -184,11 +185,11 @@ Three cards live on your home screen so you rarely have to open another app. Set
 
 Temperature and air quality under the clock, from [Open-Meteo](https://open-meteo.com/) (no account, no key).
 
-- Settings > **Weather**: **Search for a city**, or **From your location** (approximate, one-shot).
+- Setup offers it as an optional step, with a note that it uses an outside service. You can also turn it on later: Settings > **Weather**, **Search for a city**, or **From your location** (approximate, one-shot). If you skipped it, nothing is sent.
 - Choose **°C or °F**, and the **US or EU** air-quality scale.
 - Tap the line to open your weather app; **touch and hold** it to refresh.
 - Settings > **Weather app** picks which app opens (default: auto-detect). Changing it from the default follows the usual wait.
-- Your place is sent to Open-Meteo only when the weather refreshes.
+- Your place is sent to Open-Meteo only when the weather refreshes: when you open the launcher and the reading is more than 30 minutes old, never more than once every 5 minutes. Air quality is a model estimate (about 11 km resolution in Europe, 45 km elsewhere), not a nearby sensor.
 
 <br clear="right">
 
@@ -198,12 +199,13 @@ Temperature and air quality under the clock, from [Open-Meteo](https://open-mete
 
 Settings > **Appearance**:
 
-- **Theme:** Midnight (AMOLED), Nord, Dracula, Gruvbox, Catppuccin, Rosé Pine, Paper, Sand, Glass and Material You.
+- **Theme:** sixteen built in. The minimal ones: **Mono Black** (the default on a new install), Graphite, Ink & Sage, and the light Paper White, Fog and Bone. Then Midnight (AMOLED), Nord, Dracula, Gruvbox, Catppuccin, Rosé Pine, Paper, Sand, Glass and Material You. If you used an older version your theme stays as it was.
+- **Show app icons:** round icons next to the names on your home screen (the app pickers always show them). It is also a step in setup.
 - **Background:** Solid, Gradient, Drifting (slowly moving), Wallpaper (your system wallpaper) or **Picture** (your own, with blur and dim).
 - **Font:** System, Inter, Space Grotesk, JetBrains Mono, Fraunces, Caveat, or **Import a font file** (TTF/OTF).
 - **Accent colour:** a palette of colours.
 - **Clock:** Thin, Bold stack, Mono, Analog, Words (and styles from imported themes); System, 12 hour or 24 hour; show seconds; show date.
-- **App list:** alignment (left, centre, right), text size, row spacing, weight, capitalisation, and optional **app icons** with **icon pack** support (ADW/Nova style).
+- **App list:** alignment (left, centre, right), text size, row spacing, weight, capitalisation, and **icon pack** support for the app icons (ADW/Nova style).
 - **Import .zip:** load a custom theme. See the [Theme guide](Theme-guide).
 
 <br clear="right">
@@ -212,7 +214,7 @@ Settings > **Appearance**:
 
 <img src="https://raw.githubusercontent.com/wiki/spignelon/steadfast-launcher/images/stayontrack.png" width="200" align="right">
 
-Settings > **Stay on track** has four extras. All are **off until you choose them**. The first three use Android's **Accessibility** permission, which you switch on yourself and can switch off any time; Steadfast only learns *which app is showing*. It cannot read your screen, messages or typing, and nothing leaves your phone. They only act while Steadfast is your **home app**.
+Settings > **Stay on track** has five extras. All are **off until you choose them**. All but Safe web use Android's **Accessibility** permission, which you switch on yourself and can switch off any time; Steadfast only learns *which app is showing*. It cannot read your screen, messages or typing, and nothing leaves your phone. They only act while Steadfast is your **home app**.
 
 **To turn on Accessibility:** tap the permission row in the page, open Accessibility settings, choose **Steadfast**, and switch it on. On Android 13+ you may first need App info > three dots > **Allow restricted settings**.
 
@@ -241,6 +243,21 @@ A small pill that floats over the apps you pick and counts **today's time** in t
 - **Drag** the pill anywhere; it remembers its place. Change its **colour**.
 - **A new day starts at**: set when the counter restarts (for example 4:00 am if you sleep at 3).
 - It hides on the home screen and the lock screen.
+
+<br clear="right">
+
+### Daily limits
+
+<img src="https://raw.githubusercontent.com/wiki/spignelon/steadfast-launcher/images/limits.png" width="200" align="right">
+
+Give an app a number of minutes for the day, for example 20 minutes of a social app. Once you have used it that long, it **closes, and closes again every time you open it, until the next day starts**.
+
+- Settings > Stay on track > **Daily limits**: pick an app and a time.
+- A new or **stricter** limit is instant. A longer limit, or removing one, waits **1 to 7 days** (you choose once, and it can only be made longer afterwards), so a used-up limit can't be lifted the same afternoon.
+- Time counts while the app is in front and the screen is on. The day starts at the time set under Floating timer > **A new day starts at**.
+- A backup restore can only make limits stricter.
+- Steadfast, Settings, the phone and calls, your keyboard and file pickers can't be limited.
+- It uses the same Accessibility permission as App guard and only works while Steadfast is your home app.
 
 <br clear="right">
 
