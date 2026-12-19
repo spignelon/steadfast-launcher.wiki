@@ -199,7 +199,7 @@ Temperature and air quality under the clock, from [Open-Meteo](https://open-mete
 
 Settings > **Appearance**:
 
-- **Theme:** sixteen built in. The minimal ones: **Mono Black** (the default on a new install), Graphite, Ink & Sage, and the light Paper White, Fog and Bone. Then Midnight (AMOLED), Nord, Dracula, Gruvbox, Catppuccin, Rosé Pine, Paper, Sand, Glass and Material You. If you used an older version your theme stays as it was.
+- **Theme:** twenty-two built in. **Ocean** is the default on a new install, with Indigo, Cyan Night, Aurora, Ember and Neon Rose (a deep coloured background and one bright accent). The minimal ones: Mono Black, Graphite, Ink & Sage, and the light Paper White, Fog and Bone. Then Midnight (AMOLED), Nord, Dracula, Gruvbox, Catppuccin, Rosé Pine, Paper, Sand, Glass and Material You (colours taken from your wallpaper by Android 12 or newer). If you used an older version your theme stays as it was.
 - **Show app icons:** round icons next to the names on your home screen (the app pickers always show them). It is also a step in setup.
 - **Background:** Solid, Gradient, Drifting (slowly moving), Wallpaper (your system wallpaper) or **Picture** (your own, with blur and dim).
 - **Font:** System, Inter, Space Grotesk, JetBrains Mono, Fraunces, Caveat, or **Import a font file** (TTF/OTF).
