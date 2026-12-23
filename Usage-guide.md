@@ -199,7 +199,7 @@ Temperature and air quality under the clock, from [Open-Meteo](https://open-mete
 
 Settings > **Appearance**:
 
-- **Theme:** twenty-two built in. **Ocean** is the default on a new install, with Indigo, Cyan Night, Aurora, Ember and Neon Rose (a deep coloured background and one bright accent). The minimal ones: Mono Black, Graphite, Ink & Sage, and the light Paper White, Fog and Bone. Then Midnight (AMOLED), Nord, Dracula, Gruvbox, Catppuccin, Rosé Pine, Paper, Sand, Glass and Material You (colours taken from your wallpaper by Android 12 or newer). If you used an older version your theme stays as it was.
+- **Theme:** twenty-two built in. **Ocean** is the default on a new install (from the 1.4.4 nightly it is **Material You**, which uses Ocean's colours below Android 12 and follows the phone's light or dark mode), with Indigo, Cyan Night, Aurora, Ember and Neon Rose (a deep coloured background and one bright accent). The minimal ones: Mono Black, Graphite, Ink & Sage, and the light Paper White, Fog and Bone. Then Midnight (AMOLED), Nord, Dracula, Gruvbox, Catppuccin, Rosé Pine, Paper, Sand, Glass and Material You (colours taken from your wallpaper by Android 12 or newer). If you used an older version your theme stays as it was.
 - **Show app icons:** round icons next to the names on your home screen (the app pickers always show them). It is also a step in setup.
 - **Background:** Solid, Gradient, Drifting (slowly moving), Wallpaper (your system wallpaper) or **Picture** (your own, with blur and dim).
 - **Font:** System, Inter, Space Grotesk, JetBrains Mono, Fraunces, Caveat, or **Import a font file** (TTF/OTF).
@@ -285,12 +285,20 @@ Hides adult websites on the whole phone, in every browser and app, and takes 7 d
 
 Settings > **Backup and restore**.
 
-- **Back up to a file:** one readable JSON file (`steadfast-backup-<date>.json`) with your settings, tasks and notes, saved where you choose with the system file picker.
-- **Restore from a file:** pick a backup, confirm **Restore this backup?** Your settings are replaced; tasks and notes are **added** to the ones you have.
-- On a **new phone**, tap **Restore from a backup** on the welcome screen.
-- A backup does not include your background picture, an imported font or imported themes (re-import those).
+> What is described here is in **1.4.4, currently a nightly pre-release** (see [Nightly builds](#nightly-builds)). The stable 1.4.3 writes a `.json` file with settings, tasks and notes only, without your background picture, imported font or imported themes.
+
+- **Back up to a file:** one `.zip` (`steadfast-backup-<date>.zip`), saved where you choose with the system file picker. It holds your settings and look, tasks, notes, timer, today's app time, your background picture, your imported font and every imported theme, including pictures you swapped. It is not encrypted, so keep it somewhere private.
+- **Restore from a file:** pick a backup, confirm **Restore this backup?** Your settings are replaced; tasks and notes are **added** to the ones you have. Older `.json` backups still restore.
+- After reinstalling, or on a **new phone**, tap **Restore from a backup** on the welcome screen.
+- **Finish setup:** after a restore, this page lists what only you can switch back on (default home app, Accessibility, Safe web, notifications, location, exact alarms) and which of your apps or icon pack still need installing. You can open it again from the Backup page.
+- **Not in a backup:** Android permissions, web app shortcuts (add them again from your browser), the phone's own wallpaper, and Safe web's Strict and Self-healing (run the adb commands again). The Safe web block list is downloaded again.
 - **A restore never adds apps instantly.** Apps the backup has that this phone doesn't become normal waiting requests, so a backup can't be used to get around the wait. On a fresh install the backup is taken but every wait starts again.
+- A restore never gives back time used under a daily limit today.
 - A phone that already has Bedtime on keeps it as it is.
+
+## Nightly builds
+
+Nightly builds are pre-releases made from the `nightly` branch, for trying changes before they reach the stable release. Get one from [Releases](https://github.com/spignelon/steadfast-launcher/releases) (marked **Pre-release**). It installs over the stable app and keeps your data. Android does not let you go back to an older version without uninstalling, so make a backup first. Obtainium skips pre-releases unless you turn on "Include prereleases".
 
 ## Troubleshooting
 

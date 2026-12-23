@@ -276,5 +276,5 @@ Use `.ttf` or `.otf` files. Variable fonts work, but only their default weight i
 
 - Import on a phone or emulator, then open home, search, a long-press menu, the mindful pause (set a pause on an app first), Settings and Appearance. Check long app names and a big system font size.
 - The clock sits over the wallpaper, so check the time is readable in every style the user might pick.
-- Backups store only which theme is selected, not the theme files. After restoring on a new phone, import the zip again.
+- From the 1.4.4 nightly, a backup includes your imported themes and the pictures you swapped in them. In 1.4.3 and earlier it stores only which theme is selected, so import the zip again after restoring.
 - Only put pictures and fonts in a theme that you made or have the right to share. Official logos and artwork belong to their owners: keep themes built from them for your own phone and do not share or publish them.

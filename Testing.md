@@ -1,6 +1,6 @@
 # Testing
 
-Three layers, from fast to realistic. All of them run in CI on every push and pull request.
+Three layers, from fast to realistic. All of them run in CI on every push to `main` and `nightly`, and on every pull request.
 
 | Layer | Where | Runs on | What it covers |
 |---|---|---|---|
@@ -19,6 +19,16 @@ Three layers, from fast to realistic. All of them run in CI on every push and pu
 
 `connectedDebugAndroidTest` installs the debug app and removes it afterwards, which also wipes its data on that device.
 Use an emulator, not your own phone.
+
+## Backup and restore on a device
+
+`BackupArchiveTest` covers the zip (round trip, unsafe paths, size caps). Before a release, also do the real thing on an emulator:
+
+1. Set up a look that uses everything: an imported theme with a swapped picture, your own background picture, an imported font, two profiles, notes, tasks, a daily limit, bedtime and Safe web.
+2. Settings > Backup and restore > Back up to a file.
+3. `adb uninstall app.steadfast.launcher.debug`, install again, and tap **Restore from a backup** on the welcome screen.
+4. The home screen should look the same, and **Finish setup** should list only the permissions and missing apps.
+5. Also restore an older `.json` backup over a set-up install: new apps must become waiting requests.
 
 ## Property tests
 
