@@ -214,7 +214,7 @@ Settings > **Appearance**:
 
 <img src="https://raw.githubusercontent.com/wiki/spignelon/steadfast-launcher/images/stayontrack.png" width="200" align="right">
 
-Settings > **Stay on track** has five extras. All are **off until you choose them**. All but Safe web use Android's **Accessibility** permission, which you switch on yourself and can switch off any time; Steadfast only learns *which app is showing*. It cannot read your screen, messages or typing, and nothing leaves your phone. They only act while Steadfast is your **home app**.
+Settings > **Stay on track** has five extras. All are **off until you choose them**. All but Safe web use Android's **Accessibility** permission, which you switch on yourself and can switch off any time; Steadfast only learns *which app is showing*. It cannot read your screen, messages or typing, and nothing leaves your phone. In the stable release they only act while Steadfast is your **home app**. **Nightly builds from 1.4.4-beta.2** keep App guard, Daily limits and Bedtime working in other launchers too: see *Keep these rules in other launchers* below.
 
 **To turn on Accessibility:** tap the permission row in the page, open Accessibility settings, choose **Steadfast**, and switch it on. On Android 13+ you may first need App info > three dots > **Allow restricted settings**.
 
@@ -260,6 +260,10 @@ Give an app a number of minutes for the day, for example 20 minutes of a social 
 - It uses the same Accessibility permission as App guard and only works while Steadfast is your home app.
 
 <br clear="right">
+
+### Keep these rules in other launchers (nightly)
+
+On by default, shown on the App guard, Daily limits and Bedtime pages and during setup, and switched back on whenever you switch a rule on. With it on, making another launcher your home app doesn't lift your rules. Switching it off, or switching App guard off, takes the same wait as your daily limits (1 to 7 days, 1 by default); tap the countdown to cancel. Nothing gets looser from an hour before bedtime until it ends. Switching off the Accessibility permission or uninstalling Steadfast still ends the rules, because Android always allows that.
 
 ### Bedtime lock
 
@@ -310,7 +314,7 @@ Nightly builds are pre-releases made from the `nightly` branch, for trying chang
 
 **I never got the "ready to add" notification.** Allow notifications for Steadfast in Android Settings. Ready apps also show under Settings > **Waiting to be added**.
 
-**App guard isn't closing anything.** Check three things: the Accessibility switch is on for Steadfast, Steadfast is your default home app, and **Close apps I didn't choose** is on. On Android 13+, allow restricted settings (above).
+**App guard isn't closing anything.** Check three things: the Accessibility switch is on for Steadfast, Steadfast is your default home app (or, on nightly builds, *Keep these rules in other launchers* is on), and **Close apps I didn't choose** is on. On Android 13+, allow restricted settings (above).
 
 **The floating timer doesn't show.** The Accessibility permission must be on, the app must be in the timer list, and the pill hides on the home and lock screens.
 
