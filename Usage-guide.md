@@ -302,6 +302,8 @@ Nightly builds are pre-releases made from the `nightly` branch, for trying chang
 
 ## Troubleshooting
 
+**"App blocked to protect your device" or "App not installed" when installing or updating.** This is Google Play Protect. Don't uninstall the copy you have; see [Install](Getting-started#1-install) for installing over USB.
+
 **The Home button opens my old launcher.** Settings > **Default launcher** > tap it and choose Steadfast, or Android Settings > Apps > Default apps > Home app.
 
 **An app I want isn't on my home screen.** Tick it in Settings > Home apps; it waits first, then you tap **Add** when the notification (or Settings > Waiting to be added) shows it.

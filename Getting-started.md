@@ -18,6 +18,20 @@ You need **Android 8.0 or newer**. The app is about 2 MB, needs no Google Play S
 
 Every release has exactly one APK, signed with the same key, so updates install over the old version and keep your settings.
 
+**If you see "App blocked to protect your device"**
+
+In some countries, including India, Google Play Protect stops an app that is installed from a browser, messaging app or file manager when it can ask for Accessibility access. You may then also see **App not installed**. Steadfast uses that access for its optional guard features (app guard, bedtime, daily limits, floating timer), so the block can apply even if you never switch them on.
+
+You can install it from a computer over USB instead:
+
+1. Install [Android platform tools](https://developer.android.com/tools/releases/platform-tools) on the computer, and download the APK there from [Releases](https://github.com/spignelon/steadfast-launcher/releases).
+2. On the phone, open Settings > About phone and tap **Build number** seven times, then turn on **USB debugging** under Developer options.
+3. Connect the phone with a cable and tap **Allow** on the phone.
+4. Run `adb install -r steadfast-launcher-X.Y.Z.apk`. The `-r` keeps your data if Steadfast is already installed.
+5. Turn **USB debugging** off again.
+
+If Steadfast is already on your phone and an update is blocked, **don't uninstall it**: you would lose your setup, and installing it again the same way may be blocked too. Use the steps above, which update it in place.
+
 ## 2. First run: the setup steps
 
 <img src="https://raw.githubusercontent.com/wiki/spignelon/steadfast-launcher/images/ob1.png" width="160"> <img src="https://raw.githubusercontent.com/wiki/spignelon/steadfast-launcher/images/look.png" width="160"> <img src="https://raw.githubusercontent.com/wiki/spignelon/steadfast-launcher/images/waitsetup.png" width="160"> <img src="https://raw.githubusercontent.com/wiki/spignelon/steadfast-launcher/images/picker.png" width="160"> <img src="https://raw.githubusercontent.com/wiki/spignelon/steadfast-launcher/images/weatherstep.png" width="160">
