@@ -199,7 +199,7 @@ Temperature and air quality under the clock, from [Open-Meteo](https://open-mete
 
 Settings > **Appearance**:
 
-- **Theme:** twenty-two built in. **Ocean** is the default on a new install (from the 1.4.4 nightly it is **Material You**, which uses Ocean's colours below Android 12 and follows the phone's light or dark mode), with Indigo, Cyan Night, Aurora, Ember and Neon Rose (a deep coloured background and one bright accent). The minimal ones: Mono Black, Graphite, Ink & Sage, and the light Paper White, Fog and Bone. Then Midnight (AMOLED), Nord, Dracula, Gruvbox, Catppuccin, Rosé Pine, Paper, Sand, Glass and Material You (colours taken from your wallpaper by Android 12 or newer). If you used an older version your theme stays as it was.
+- **Theme:** twenty-two built in. **Material You** is the default on a new install (it uses Ocean's colours below Android 12 and follows the phone's light or dark mode), with Ocean, Indigo, Cyan Night, Aurora, Ember and Neon Rose (a deep coloured background and one bright accent). The minimal ones: Mono Black, Graphite, Ink & Sage, and the light Paper White, Fog and Bone. Then Midnight (AMOLED), Nord, Dracula, Gruvbox, Catppuccin, Rosé Pine, Paper, Sand, and Glass. If you used an older version your theme stays as it was.
 - **Show app icons:** round icons next to the names on your home screen (the app pickers always show them). It is also a step in setup.
 - **Background:** Solid, Gradient, Drifting (slowly moving), Wallpaper (your system wallpaper) or **Picture** (your own, with blur and dim).
 - **Font:** System, Inter, Space Grotesk, JetBrains Mono, Fraunces, Caveat, or **Import a font file** (TTF/OTF).
@@ -214,7 +214,7 @@ Settings > **Appearance**:
 
 <img src="https://raw.githubusercontent.com/wiki/spignelon/steadfast-launcher/images/stayontrack.png" width="200" align="right">
 
-Settings > **Stay on track** has five extras. All are **off until you choose them**. All but Safe web use Android's **Accessibility** permission, which you switch on yourself and can switch off any time; Steadfast only learns *which app is showing*. It cannot read your screen, messages or typing, and nothing leaves your phone. In the stable release they only act while Steadfast is your **home app**. **Nightly builds from 1.4.4-beta.2** keep App guard, Daily limits and Bedtime working in other launchers too: see *Keep these rules in other launchers* below.
+Settings > **Stay on track** has five extras. All are **off until you choose them**. All but Safe web use Android's **Accessibility** permission, which you switch on yourself and can switch off any time; Steadfast only learns *which app is showing*. It cannot read your screen, messages or typing, and nothing leaves your phone. App guard, Daily limits and Bedtime keep working in other launchers too: see *Keep these rules in other launchers* below.
 
 **To turn on Accessibility:** tap the permission row in the page, open Accessibility settings, choose **Steadfast**, and switch it on. On Android 13+ you may first need App info > three dots > **Allow restricted settings**.
 
@@ -261,7 +261,7 @@ Give an app a number of minutes for the day, for example 20 minutes of a social 
 
 <br clear="right">
 
-### Keep these rules in other launchers (nightly)
+### Keep these rules in other launchers
 
 On by default, shown on the App guard, Daily limits and Bedtime pages and during setup, and switched back on whenever you switch a rule on. With it on, making another launcher your home app doesn't lift your rules. Switching it off, or switching App guard off, takes the same wait as your daily limits (1 to 7 days, 1 by default); tap the countdown to cancel. Nothing gets looser from an hour before bedtime until it ends. Switching off the Accessibility permission or uninstalling Steadfast still ends the rules, because Android always allows that.
 
@@ -289,7 +289,7 @@ Hides adult websites on the whole phone, in every browser and app, and takes 7 d
 
 Settings > **Backup and restore**.
 
-> What is described here is in **1.4.4, currently a nightly pre-release** (see [Nightly builds](#nightly-builds)). The stable 1.4.3 writes a `.json` file with settings, tasks and notes only, without your background picture, imported font or imported themes.
+> This needs **1.4.5 or newer**. 1.4.3 and earlier write a `.json` file with settings, tasks and notes only, without your background picture, imported font or imported themes.
 
 - **Back up to a file:** one `.zip` (`steadfast-backup-<date>.zip`), saved where you choose with the system file picker. It holds your settings and look, tasks, notes, timer, today's app time, your background picture, your imported font and every imported theme, including pictures you swapped. It is not encrypted, so keep it somewhere private.
 - **Restore from a file:** pick a backup, confirm **Restore this backup?** Your settings are replaced; tasks and notes are **added** to the ones you have. Older `.json` backups still restore.
@@ -314,7 +314,7 @@ Nightly builds are pre-releases made from the `nightly` branch, for trying chang
 
 **I never got the "ready to add" notification.** Allow notifications for Steadfast in Android Settings. Ready apps also show under Settings > **Waiting to be added**.
 
-**App guard isn't closing anything.** Check three things: the Accessibility switch is on for Steadfast, Steadfast is your default home app (or, on nightly builds, *Keep these rules in other launchers* is on), and **Close apps I didn't choose** is on. On Android 13+, allow restricted settings (above).
+**App guard isn't closing anything.** Check three things: the Accessibility switch is on for Steadfast, Steadfast is your default home app (or *Keep these rules in other launchers* is on), and **Close apps I didn't choose** is on. On Android 13+, allow restricted settings (above).
 
 **The floating timer doesn't show.** The Accessibility permission must be on, the app must be in the timer list, and the pill hides on the home and lock screens.
 
